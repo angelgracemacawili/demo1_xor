@@ -1,0 +1,17 @@
+# Compile of testbench.v was successful.
+# Compile of xor_gate.v was successful.
+# 2 compiles, 0 failed with no errors.
+# Compile of testbench.v was successful.
+# Compile of xor_gate.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.testbench
+# vsim -gui work.testbench 
+# Start time: 10:46:15 on Apr 16,2026
+# Loading work.testbench
+# Loading work.xor_gate
+add wave -position end  sim:/testbench/A
+add wave -position end  sim:/testbench/B
+add wave -position end  sim:/testbench/Y
+run
+# End time: 11:01:20 on Apr 16,2026, Elapsed time: 0:15:05
+# Errors: 0, Warnings: 6
